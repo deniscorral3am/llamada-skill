@@ -1,0 +1,21 @@
+# EJEMPLO INVENTADO para probar la skill. Ni la clínica ni las personas existen.
+# Vendedor: Lucas (agencia de IA) · Cliente: Marta, dueña de Clínica Fisio Ejemplo · Videollamada de 24 min · Acabó en «lo pensamos»
+
+[00:05] Lucas: Hola Marta, ¿qué tal? Gracias por sacar el rato.
+[00:09] Marta: Hola, bien, con lío, pero bien.
+[00:14] Lucas: Te cuento un poco quiénes somos. Somos una agencia de inteligencia artificial, montamos sistemas para clínicas que contestan a los pacientes por WhatsApp, agendan citas, hacen recordatorios, recuperan pacientes que no vuelven… Trabajamos con todo tipo de clínicas y la verdad es que los resultados son brutales. Lo que hacemos es conectar con tu agenda, entrenamos al asistente con tus servicios y en dos semanas lo tienes funcionando.
+[02:48] Marta: Vale.
+[02:51] Lucas: Y además tenemos un panel donde ves todas las conversaciones.
+[03:30] Marta: ¿Y esto cuánto cuesta más o menos?
+[03:33] Lucas: Pues mira, la implantación son 1.500 euros y luego 300 al mes de mantenimiento.
+[03:41] Marta: Uf. Vale.
+[03:44] Lucas: Pero piensa que se paga solo, eh.
+[03:47] Marta: Ya… Es que ahora mismo la recepcionista coge casi todas las llamadas. Bueno, por las tardes no, que se va a las tres.
+[03:58] Lucas: Claro, para eso es perfecto. Además el asistente no se pone mala ni se coge vacaciones.
+[04:05] Marta: Ya.
+[...]
+[19:40] Marta: ¿Y hay permanencia?
+[19:43] Lucas: No, no, ninguna. Y si quieres te puedo hacer un 20 % en la implantación si lo cerramos este mes.
+[19:50] Marta: Vale… Mira, lo hablo con mi socio y te digo algo.
+[19:55] Lucas: Perfecto, sin problema. Te mando la información por correo.
+[20:01] Marta: Genial, gracias.
